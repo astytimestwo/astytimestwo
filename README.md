@@ -41,8 +41,9 @@ When something I use breaks, I find the cause and send the fix back.
 
 - <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/plugins-workspace/3885?style=flat-square&label=" align="center" alt="status"> [Explain why watching a big folder is slow to start](https://github.com/tauri-apps/plugins-workspace/pull/3885)
 - <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/plugins-workspace/3886?style=flat-square&label=" align="center" alt="status"> [Keep the window responsive while a slow drive is read](https://github.com/tauri-apps/plugins-workspace/pull/3886)
-- <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/tauri/16854?style=flat-square&label=" align="center" alt="status"> [Document that the clipboard setting skips the paste prompt](https://github.com/tauri-apps/tauri/pull/16854)
-- <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/tauri-docs/4343?style=flat-square&label=" align="center" alt="status"> [Warn that Tauri's style nonce turns off 'unsafe-inline'](https://github.com/tauri-apps/tauri-docs/pull/4343)
+- <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/tauri/16854?style=flat-square&label=" align="center" alt="status"> [Explain what the clipboard setting allows on each system](https://github.com/tauri-apps/tauri/pull/16854)
+- <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/wry/2011?style=flat-square&label=" align="center" alt="status"> [Explain the same setting in wry, the library under Tauri](https://github.com/tauri-apps/wry/pull/2011)
+- <img src="https://img.shields.io/github/pulls/detail/state/tauri-apps/tauri-docs/4343?style=flat-square&label=" align="center" alt="status"> [Warn that Tauri's nonces and hashes turn off 'unsafe-inline'](https://github.com/tauri-apps/tauri-docs/pull/4343)
 
 **Firecrawl**, the web scraper on my home server
 
