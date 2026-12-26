@@ -2,6 +2,8 @@
 <picture><source media="(max-width: 600px)" srcset="assets/header-narrow.webp"><img src="assets/header.webp" width="825" alt="astytimestwo. I build small, fast things, and fix the tools I use."></picture>
 </p>
 
+I'm asty. I make small tools for Linux, video, Spotify, Samsung TVs and AI coding agents, and I send fixes to the open-source projects I use.
+
 ### Now building
 
 <p>
@@ -32,6 +34,17 @@
 <a href="https://github.com/astytimestwo/frostline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/frostline-dark.webp"><img src="assets/frostline-light.webp" width="410" alt="frostline: a site and app blocker for Linux that you can't talk your way out of"></picture></a>
 <a href="https://github.com/astytimestwo/zen-sudo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zen-sudo-dark.webp"><img src="assets/zen-sudo-light.webp" width="410" alt="zen-sudo: root for AI coding agents, limited to a fixed list of safe commands"></picture></a>
 </p>
+
+**The same list in words**
+
+- [wavvie](https://github.com/astytimestwo/wavvie-spotify-engine) puts new releases from every artist you follow on Spotify into one private playlist. Windows, Linux and a command line.
+- [zen-sudo](https://github.com/astytimestwo/zen-sudo) lets AI coding agents such as Claude Code use sudo on Ubuntu for a fixed list of commands, and refuses the rest.
+- [frostline](https://github.com/astytimestwo/frostline) is a website and app blocker for Linux, and a Cold Turkey alternative, that you can't talk your way out of.
+- [CKast](https://github.com/astytimestwo/CKast) mirrors a Windows PC to a Samsung Tizen TV over Wi-Fi. [CKast-advanced](https://github.com/astytimestwo/CKast-advanced) is a TV media player with the sound on your PC.
+- [s10-linux-server](https://github.com/astytimestwo/s10-linux-server) is how an old Galaxy S10 became a Linux home server with postmarketOS.
+- [gods-hands](https://github.com/astytimestwo/gods-hands) encrypts text and files until a date you choose. Nobody can open them early, not even you. Alpha, not audited.
+- [spscolour](https://github.com/astytimestwo/spscolour) fixes wrong color tags in H.264 and HEVC video without re-encoding.
+- [automatio](https://github.com/astytimestwo/automatio) repairs Playwright scripts when a site changes and a selector breaks.
 
 ### Fixes I've sent to other projects
 
